@@ -1,21 +1,19 @@
 This wiki is aimed at PDF developers and people who need to create PDF documents. Maybe you need to port it to another language or you are interested in how PDF works. Plus I want to document what I learned about PDF during the development of this library.
 
-# How a PDF is made
-
 ## Objects
 
 A PDF document is made up of 10 different data types:
 
-*     Null (not actually written into the PDF)
-*     Boolean (true | false)
-*     Integer (ex 5)
-*     Real (ex. 5.6)
-*     Name (ex. /BlendMode)
-*     String (regular or in hexadecimal, written in braces: (Hello) )
-*     Array (ex. [3 4 5])
-*     Dictionary (key => value storage - ex. << /BlendMode /Multiply >>)
-*     Stream (arbitrary data, images, graphics, etc.)
-*     Reference (to another object, using an index and a generation number)
+* Null (not actually written into the PDF)
+* Boolean (true | false)
+* Integer (ex 5)
+* Real (ex. 5.6)
+* Name (ex. `/BlendMode`)
+* String (regular or in hexadecimal, written in braces: (Hello) )
+* Array (ex. [3 4 5])
+* Dictionary (key => value storage - ex. << /BlendMode /Multiply >>)
+* Stream (arbitrary data, images, graphics, etc.)
+* Reference (to another object, using an index and a generation number)
 
 These data types encode everything that is contained in a PDF file. While they can technically be combined in any way, the PDF spec has sometimes very weird rules about how it needs the data.
 
@@ -62,7 +60,7 @@ Metadata is a bit of a wild story in PDF. Back in the old days, metadata was hel
 | -------------------- | -------------------------------- |------------------------------- |
 | `/GTS_PDFXVersion`   | PDF version identifer string     | `PDF/X-3:2002`                 |
 | `/CreationDate`      | Creation date of the PDF         | `D:20170701120145+02'00'`      |
-| `/ModDate`           | Last modification                | `D:20170701120145+02'00        |
+| `/ModDate`           | Last modification                | `D:20170701120145+02'00'`      |
 | `/Trapped`           | If the PDF is trapped (bool)     | `false`                        |
 | `/Title`             | Title of the PDF document        | `Hello World PDF`              |
 
