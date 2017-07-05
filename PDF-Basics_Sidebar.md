@@ -1,7 +1,11 @@
 1. PDF Basics
+
 1.1 File structure / PDF Syntax
+
 1.1.1 Hello World PDF
+
 1.1.2 File structure
+
 ### Implementation limits
 ## Metadata & page parameters
 ### PDF Metadata
