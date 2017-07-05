@@ -1,7 +1,5 @@
 # PDF Basics
-___
 ## File structure / PDF Syntax
-___
 ### Hello World PDF
 ### File structure
 ### Implementation limits
@@ -36,7 +34,11 @@ ___
 ### Viewing options
 ## Presentations
 ## Minimizing file size
+___
 # Advanced Typography
+___
 # Advanced Graphics
+___
 # Reference
+___
 # Addendum
