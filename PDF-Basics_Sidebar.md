@@ -1,5 +1,7 @@
-- PDF Basics
-    - File structure / PDF Syntax
+# PDF Basics
+___
+## File structure / PDF Syntax
+___
 ### Hello World PDF
 ### File structure
 ### Implementation limits
