@@ -23,7 +23,7 @@
 #### JPEG
 #### PNG
 ### Fonts
-#### Postscript Type 1
+##### Postscript Type 1
 #### TrueType
 #### OpenType
 ## Layout
